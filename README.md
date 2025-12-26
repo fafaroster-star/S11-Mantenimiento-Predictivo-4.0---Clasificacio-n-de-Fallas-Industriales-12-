@@ -1,0 +1,1 @@
+# S11-Mantenimiento-Predictivo-4.0---Clasificacio-n-de-Fallas-Industriales-12-
